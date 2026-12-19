@@ -1,0 +1,7 @@
+* Voltage and current source together (superposition check).
+* Expect V(mid) = 5.5 V
+Vs  in  0    10
+R1  in  mid  1k
+R2  mid 0    1k
+Is  0   mid  1m
+.end

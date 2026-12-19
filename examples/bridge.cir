@@ -1,0 +1,9 @@
+* Wheatstone bridge, slightly unbalanced (R4 = 2.2k).
+* Try balancing it (R4 = 2k) and watch V(a) - V(b) go to zero.
+V1   top 0   10
+R1   top a   1k
+R2   a   0   2k
+R3   top b   1k
+R4   b   0   2.2k
+Rg   a   b   500     ; "galvanometer"
+.end

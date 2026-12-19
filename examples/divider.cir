@@ -1,0 +1,5 @@
+* Simple voltage divider: expect V(2) = 5 V, I(V1) = -5 mA
+V1 1 0 DC 10
+R1 1 2 1k
+R2 2 0 1k
+.end
